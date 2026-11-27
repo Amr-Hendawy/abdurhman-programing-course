@@ -2,11 +2,12 @@
 // Fix the problem in this code. Do not change the Expected Result.
 
 let result = "Hello" * 5;
-if (result === NaN) {
+if (Number.isNaN(result)) {
   console.log("Invalid Number");
 } else {
   console.log("Valid Number");
 }
+console.log(typeof result);
 
 // Expected Result:
 // Invalid Number

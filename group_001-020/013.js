@@ -3,7 +3,7 @@
 
 let price = 200;
 let discount = 20;
-price *= discount / 100;
+price -= price * discount / 100;
 console.log(price);
 
 // Expected Result:

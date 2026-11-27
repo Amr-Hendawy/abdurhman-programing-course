@@ -3,6 +3,7 @@
 
 let price = "100";
 let quantity = 3;
+price = Number(price)
 let total = price * quantity;
 console.log(total);
 console.log(typeof total);
