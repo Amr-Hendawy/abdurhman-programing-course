@@ -2,7 +2,7 @@
 // Fix the problem in this code. Do not change the Expected Result.
 
 let quantity = 0;
-if (quantity) console.log("Quantity Available");
+if (quantity == 0) console.log("Quantity Available");
 else console.log("No Quantity");
 
 // Expected Result:
